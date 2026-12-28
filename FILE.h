@@ -1,3 +1,6 @@
+#ifndef FILE_H
+#define FILE_H
+
 typedef uint64_t ADDR;
 enum FSEEK_FROM
 {
@@ -35,3 +38,4 @@ struct FILE
   ADDR io_addr, file_addr;
   uint64_t priv;
 };
+#endif /* FILE_H */
