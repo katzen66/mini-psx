@@ -5,7 +5,7 @@
 typedef struct {
   uint8_t buf[PIPE_BUF_SIZE];
   size_t curr;
-} SOCKET;
+} PIPE;
 ssize_t read(int fildes, void *buf, size_t nbyte);
 ssize_t write(int fildes, const void *buf, size_t nbyte);
 int open(const char *path, int oflag, ...);   /* optional third arg: mode_t mode */
