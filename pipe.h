@@ -1,7 +1,6 @@
 #ifndef PIPE_H
 #define PIPE_H
 
-#include "types.h"
 #define PIPE_BUF_SIZE 64
 typedef struct {
   uint8_t buf[PIPE_BUF_SIZE];
